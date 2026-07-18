@@ -903,6 +903,7 @@ markers:
   - {type: punctuation, offset: 1934, content: 。, id: ''}
   - {type: 'tls:seg', offset: 1934, content: '', id: KR4k0133_kf_074-p.0s.336}
   - {type: punctuation, offset: 1934, content: (, id: ''}
+  - {type: 'voice:problem', offset: 1934, length: 190, id: KR4k0133_kf_074-bkkvprob1, source: parens, bucket: body, code: expected-close, message: 'expected '')'' after ''('' at offset 1934, got ''('' at offset 2124'}
   - {type: punctuation, offset: 1936, content: 《, id: ''}
   - {type: punctuation, offset: 1938, content: 》, id: ''}
   - {type: punctuation, offset: 1939, content: ：, id: ''}
@@ -2265,4 +2266,4 @@ markers:
   - {type: line-break, offset: 5695, content: '', id: ''}
   - {type: paragraph-break, offset: 5695, content: '', id: KR4k0133_kf_074-p.0_end, role: close}
   back: []
-hash: sha256:94bc19e614c8a691b6f2687b80a46cb6ee910651e0e8718759674b1c713be6bf
+hash: sha256:bde256e0602f1f266bb63dafe59bca2e8a60b53cb52f991d159d6e933aadd3b3
